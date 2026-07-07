@@ -1,0 +1,39 @@
+.chat-window {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.user {
+    align-self: flex-end;
+    background: #2563eb;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    max-width: 70%;
+}
+
+.bot {
+    align-self: flex-start;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 15px;
+    max-width: 70%;
+}
+
+.user strong,
+.bot strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.user p,
+.bot p {
+    margin: 0;
+    line-height: 1.6;
+}
